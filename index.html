@@ -3,121 +3,46 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Miguel Jara Sepúlveda · Full Stack Developer Senior</title>
-<meta name="description" content="Full Stack Developer Senior con 7+ años de experiencia en JavaScript, TypeScript, React y Node.js. Santiago, Chile.">
+<title>Miguel Jara · Full Stack Developer</title>
+<meta name="description" content="Miguel Jara, Full Stack Developer en Santiago, Chile.">
 <style>
-  :root {
-    --bg: #f6f8fb; --card: #ffffff; --text: #1f2933; --muted: #52606d;
-    --accent: #13509b; --accent-dark: #0b2545; --line: #d9e2ec; --chip: #e8eef7;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg: #0d1520; --card: #152131; --text: #e4e7eb; --muted: #9aa5b1;
-            --accent: #5b9bf0; --accent-dark: #cfe0f7; --line: #243447; --chip: #1d2d42; }
+  :root { --bg: #0d1520; --text: #e4e7eb; --muted: #9aa5b1; --accent: #5b9bf0; --line: #243447; }
+  @media (prefers-color-scheme: light) {
+    :root { --bg: #f6f8fb; --text: #1f2933; --muted: #52606d; --accent: #13509b; --line: #d9e2ec; }
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; background: var(--bg);
-         color: var(--text); line-height: 1.6; }
-  .wrap { max-width: 860px; margin: 0 auto; padding: 56px 24px 72px; }
-  header h1 { font-size: clamp(30px, 6vw, 44px); color: var(--accent-dark); line-height: 1.1; }
-  header .role { font-size: 19px; color: var(--accent); font-weight: 600; margin-top: 8px; }
-  header p.lead { margin-top: 16px; color: var(--muted); font-size: 17px; max-width: 680px; }
-  .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
-  .btn { display: inline-block; padding: 9px 16px; border-radius: 8px; text-decoration: none;
-         font-weight: 600; font-size: 15px; border: 1px solid var(--accent); color: var(--accent); }
-  .btn.primary { background: var(--accent); color: #fff; }
-  section { margin-top: 48px; }
-  h2 { font-size: 14px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--accent);
-       border-bottom: 1px solid var(--line); padding-bottom: 8px; margin-bottom: 20px; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
-  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 20px; }
-  .card h3 { font-size: 17px; color: var(--accent-dark); }
-  .card .meta { font-size: 13px; color: var(--muted); margin: 2px 0 10px; }
-  .card p, .card li { font-size: 15px; }
-  .card ul { margin-left: 18px; }
-  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
-  .chip { background: var(--chip); color: var(--accent-dark); font-size: 12.5px; padding: 3px 10px; border-radius: 999px; }
-  .job { padding: 16px 0; border-bottom: 1px solid var(--line); }
-  .job:last-child { border-bottom: 0; }
-  .job h3 { font-size: 17px; color: var(--accent-dark); }
-  .job .meta { font-size: 14px; color: var(--muted); }
-  .skills dt { font-weight: 700; color: var(--accent-dark); margin-top: 10px; }
-  .skills dd { color: var(--text); }
-  footer { margin-top: 56px; font-size: 14px; color: var(--muted); text-align: center; }
-  footer a { color: var(--accent); }
+  body {
+    min-height: 100vh; display: grid; place-items: center; padding: 32px 24px;
+    font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+    background: var(--bg); color: var(--text); line-height: 1.65;
+  }
+  main { max-width: 620px; }
+  .hello { color: var(--accent); font-weight: 600; letter-spacing: .5px; }
+  h1 { font-size: clamp(34px, 7vw, 52px); line-height: 1.1; margin-top: 6px; }
+  .role { font-size: 20px; color: var(--muted); margin-top: 8px; }
+  p.bio { margin-top: 24px; font-size: 17.5px; }
+  .links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--line); }
+  .links a { color: var(--accent); text-decoration: none; font-weight: 600; border: 1px solid var(--accent);
+             padding: 8px 16px; border-radius: 8px; }
+  .links a:hover { background: var(--accent); color: var(--bg); }
 </style>
 </head>
 <body>
-<div class="wrap">
-
-<header>
-  <h1>Miguel Jara Sepúlveda</h1>
-  <div class="role">Full Stack Developer Senior · JavaScript · TypeScript · React · Node.js</div>
-  <p class="lead">
-    Desarrollador Full Stack con 7+ años de experiencia construyendo aplicaciones web. Actualmente desarrollo
-    para Banco Itaú una plataforma financiera con microfrontends y microservicios. Antes, como Arquitecto de
-    Software, lideré la migración de sistemas internos a React y Node.js. Santiago, Chile.
+<main>
+  <div class="hello">Hola, soy</div>
+  <h1>Miguel Jara</h1>
+  <div class="role">Full Stack Developer · Santiago, Chile</div>
+  <p class="bio">
+    Construyo aplicaciones web de punta a punta con JavaScript, TypeScript, React y Node.js.
+    Me gusta diseñar soluciones simples y mantenibles, pensar la arquitectura antes de escribir código
+    y trabajar en equipo. Hoy también integro la IA en mi forma de desarrollar, y sigo aprendiendo
+    cada día.
   </p>
   <div class="links">
-    <a class="btn primary" href="https://www.linkedin.com/in/miguel-jara-fullstack/" target="_blank" rel="noopener">LinkedIn</a>
-    <a class="btn" href="mailto:mingel.js@gmail.com">mingel.js@gmail.com</a>
+    <a href="https://www.linkedin.com/in/miguel-jara-fullstack/" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://github.com/MingelJS-dev" target="_blank" rel="noopener">GitHub</a>
+    <a href="mailto:mingel.js@gmail.com">Escríbeme</a>
   </div>
-</header>
-
-<section>
-  <h2>Proyectos destacados</h2>
-  <div class="grid">
-    <div class="card">
-      <h3>Plataforma de gestión y visualización de gastos</h3>
-      <div class="meta">Banco Itaú (vía Kabeli) · 2025 – actualidad</div>
-      <p>Plataforma financiera usada por 41 usuarios internos del banco. Microfrontends con React y TypeScript,
-         microservicios en .NET y dashboards en Amazon QuickSight sobre datos del data mesh del banco.</p>
-      <div class="chips"><span class="chip">React</span><span class="chip">TypeScript</span><span class="chip">Microfrontends</span><span class="chip">.NET</span><span class="chip">QuickSight</span><span class="chip">GitLab CI/CD</span></div>
-    </div>
-    <div class="card">
-      <h3>Migración tecnológica de sistemas internos</h3>
-      <div class="meta">Samtech S.A. · Arquitecto de Software</div>
-      <p>Lideré la migración de sistemas internos hacia React y Node.js: definición de arquitectura,
-         modelado de bases de datos y acompañamiento del equipo durante la transición.</p>
-      <div class="chips"><span class="chip">React</span><span class="chip">Node.js</span><span class="chip">Arquitectura</span><span class="chip">Liderazgo técnico</span></div>
-    </div>
-    <div class="card">
-      <h3>Captura de datos GPS en Kubernetes</h3>
-      <div class="meta">Samtech S.A. · Arquitecto de Software</div>
-      <p>Lideré el diseño de una solución de captura de datos GPS y su despliegue en Kubernetes,
-         con pipelines de CI/CD en GitHub Actions.</p>
-      <div class="chips"><span class="chip">Kubernetes</span><span class="chip">Docker</span><span class="chip">GitHub Actions</span><span class="chip">Node.js</span></div>
-    </div>
-  </div>
-</section>
-
-<section>
-  <h2>Experiencia</h2>
-  <div class="job"><h3>Full Stack Developer</h3><div class="meta">Kabeli (consultora) – Cliente: Banco Itaú · 2025 – actualidad</div></div>
-  <div class="job"><h3>Arquitecto de Software Semi Senior</h3><div class="meta">Samtech S.A. · 2023 – 2025</div></div>
-  <div class="job"><h3>Full Stack Developer</h3><div class="meta">Samtech S.A. · 2021 – 2022</div></div>
-  <div class="job"><h3>Web Developer</h3><div class="meta">Asesorías y Servicios Tecnológicos SpA · 2020 – 2021</div></div>
-  <div class="job"><h3>Desarrollador Web Junior</h3><div class="meta">Octo INC · 2019 – 2020</div></div>
-</section>
-
-<section>
-  <h2>Habilidades</h2>
-  <div class="card">
-    <dl class="skills">
-      <dt>Frontend</dt><dd>JavaScript, TypeScript, React, Angular, Redux, HTML5, CSS3, Ionic</dd>
-      <dt>Backend</dt><dd>Node.js, Express, APIs REST, .NET (C#)</dd>
-      <dt>Bases de datos</dt><dd>PostgreSQL, MySQL, SQL Server, Oracle</dd>
-      <dt>CI/CD y Cloud</dt><dd>GitLab CI/CD, GitHub Actions, Docker, Kubernetes, AWS (EC2, ECS, ECR, Elastic Beanstalk, S3)</dd>
-      <dt>Arquitectura</dt><dd>Microservicios, Microfrontends, Integración de sistemas</dd>
-      <dt>IA aplicada al desarrollo</dt><dd>Claude Code, Codex, OpenCode, Kiro, agentes, skills y MCP</dd>
-    </dl>
-  </div>
-</section>
-
-<footer>
-  Miguel Jara Sepúlveda · Santiago, Chile ·
-  <a href="mailto:mingel.js@gmail.com">mingel.js@gmail.com</a> · +56 9 7486 4187
-</footer>
-
-</div>
+</main>
 </body>
 </html>
